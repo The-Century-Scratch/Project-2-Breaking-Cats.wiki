@@ -1,13 +1,13 @@
--Platform: PC
+- Platform: PC
 
--Software, libraries and engines: Visual Studio 2019, tiled, aseprite, SDL, (insert profiling tool), (github branching policy),
+- Software, libraries and engines: Visual Studio 2019, tiled, aseprite, SDL, (insert profiling tool), (github branching policy),
 
--Performance and memory: 
+- Performance and memory: 
 
--Graphics:
+- Graphics:
 
--Features and implementation:
+- Features and implementation:
 
--Code conventions:
+- Code conventions:
 
 - Hardware:
