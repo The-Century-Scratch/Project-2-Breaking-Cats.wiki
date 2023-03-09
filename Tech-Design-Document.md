@@ -1,13 +1,20 @@
-- Platform: PC
+# Tech Design Document
 
-- Software, libraries and engines: Visual Studio 2019, tiled, aseprite, SDL, (insert profiling tool), (github branching policy),
+## Platform: PC
 
-- Performance and memory: 
+## Software, libraries and engines: Visual Studio 2019, tiled, aseprite, SDL, (insert profiling tool), (github branching policy),
 
-- Graphics:
+## Performance and memory: 
+- Performance: the game will run at 60 frames per second
 
-- Features and implementation:
+## Graphics:
 
-- Code conventions:
+- Resolution: we will use a classic 16:9 aspect ratio, which means that the screen resolution is 1920 x 1080 pixels.
 
-- Hardware:
+## Features and implementation:
+
+## Code conventions:
+
+## Hardware:
+
+[Back home](https://github.com/The-Century-Scratch/Project-2-Breaking-Cats/wiki)
