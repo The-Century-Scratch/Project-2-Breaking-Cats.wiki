@@ -1,4 +1,4 @@
-Pre-production
+##Pre-production
 In pre-production we just prepared the documentation needed to start making the game, specifying the programs, the type of art we will use, the main story of the game including its quests. The art team will mix pixel art assets done by ourselves with assets from open sources. We didn't start with the coding yet but as soon as the pre-production is done we will code the base for the game, basically add all the modules needed. Everything is susceptible to change during the development process. 
 
 Workflow
