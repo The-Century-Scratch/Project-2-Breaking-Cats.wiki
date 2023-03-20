@@ -40,5 +40,5 @@ The Century Scratch is a group of 8 students of Video Game Design and Developmen
 ***
 [< Next page >](https://github.com/The-Century-Scratch/Project-2-Breaking-Cats/wiki/2.-Game-Design-Document)
 ***
-[Go to the top](https://github.com/The-Century-Scratch/Project-2-Breaking-Cats/wiki/1.-Welcome!#welcome-to-the-breaking-cats-games-wiki)
+[Go to the top](https://github.com/The-Century-Scratch/Project-2-Breaking-Cats/wiki)
 
