@@ -1,4 +1,4 @@
-# Welcome to the Breaking Cats game's wiki!
+# Welcome to the Breaking Cats game's wiki! [[https://github.com/The-Century-Scratch/Project-2-Breaking-Cats/blob/main/Wiki/Assets/GuitarraCat.gif | width = 100px]]
 
 Breaking Cats is a 2D rpg game where everything is just... cats! You must explore different worlds to accomplish the revenge by killing The Dog.
 
