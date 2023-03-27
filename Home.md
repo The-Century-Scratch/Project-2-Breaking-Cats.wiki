@@ -1,4 +1,4 @@
-# Welcome to the Breaking Cats game's wiki! [[https://github.com/The-Century-Scratch/Project-2-Breaking-Cats/blob/main/Wiki/Assets/GuitarraCat.gif | width = 100px]]
+# Welcome to the Breaking Cats game's wiki! 
 
 Breaking Cats is a 2D rpg game where everything is just... cats! You must explore different worlds to accomplish the revenge by killing The Dog.
 
@@ -36,6 +36,8 @@ The Century Scratch is a group of 8 students of Video Game Design and Developmen
  - Art Bible - [Page 6](https://github.com/The-Century-Scratch/Project-2-Breaking-Cats/wiki/6.-Art-Bible)
  - Audio Bible - [Page 7](https://github.com/The-Century-Scratch/Project-2-Breaking-Cats/wiki/7.-Audio-Bible)
  - QA Workflow - [Page 8](https://github.com/The-Century-Scratch/Project-2-Breaking-Cats/wiki/8.-QA-Workflow)
+
+[[https://github.com/The-Century-Scratch/Project-2-Breaking-Cats/blob/main/Wiki/Assets/GuitarraCat.gif | width = 300px]]
 
 ***
 [< Next page >](https://github.com/The-Century-Scratch/Project-2-Breaking-Cats/wiki/2.-Game-Design-Document)
