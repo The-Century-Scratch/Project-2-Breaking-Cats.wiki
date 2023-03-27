@@ -11,7 +11,7 @@ _TeamLogo_
 
 ***
 
-[[https://raw.githubusercontent.com/punto16/Project1-NosusStudio/main/Wiki/Home/Team_photo.jpg | width = 600px]]
+[[https://github.com/The-Century-Scratch/Project-2-Breaking-Cats/blob/main/Wiki/Assets/Fotoegrupo.png | width = 600px]]
 
 _TeamPhoto_
 
